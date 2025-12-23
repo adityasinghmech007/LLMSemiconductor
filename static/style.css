@@ -1,0 +1,30 @@
+.answer-content {
+    white-space: normal;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 4px;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.answer-content p {
+    margin-bottom: 14px;
+}
+
+.answer-content ul,
+.answer-content ol {
+    margin-left: 22px;
+    margin-bottom: 14px;
+}
+
+.answer-content li {
+    margin-bottom: 6px;
+}
+
+.answer-content h3,
+.answer-content h4 {
+    margin-top: 20px;
+    margin-bottom: 8px;
+    color: #0f4c81;
+}

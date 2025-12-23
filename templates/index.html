@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Semiconductor Troubleshooting Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1>🔧 Semiconductor Troubleshooting Assistant</h1>
+        <p>AI-assisted field diagnostics using historical repairs & manuals</p>
+    </header>
+
+    <main class="container">
+        <form method="post" class="question-box">
+            <label for="question">Describe the issue</label>
+            <textarea
+                id="question"
+                name="question"
+                placeholder="Example: RF reflected power high, PX1A7 alarm, match not tuning"
+                required>{{ question }}</textarea>
+
+            <button type="submit">Analyze Issue</button>
+        </form>
+
+        {% if answer %}
+        <section class="answer-box">
+            <h2>🛠 Recommended Troubleshooting Actions</h2>
+            <div class="answer-content">
+                {{ answer | safe }}
+            </div>
+        </section>
+        {% endif %}
+    </main>
+
+    <footer class="footer">
+        <p>Internal Engineering Tool • AI-assisted guidance only • Always follow safety SOPs</p>
+    </footer>
+</body>
+</html>
